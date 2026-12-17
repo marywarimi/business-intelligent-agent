@@ -1,5 +1,8 @@
+import time
 from agents import Runner
 from agent.info import info_agent
 
-result = Runner.run_sync(info_agent, "Hi Info! Who are you and what can you help me with?")
+start = time.time()
+result = Runner.run_sync(info_agent, "What was our total revenue last month?")
 print(result.final_output)
+print(f"Took {time.time() - start:.1f} seconds")

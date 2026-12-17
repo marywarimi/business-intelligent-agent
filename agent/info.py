@@ -12,7 +12,7 @@ client = AsyncOpenAI(
 )
 
 model = OpenAIChatCompletionsModel(
-    model="z-ai/glm-5.3-flash",
+    model="qwen/qwen4-35b-a3b",
     openai_client=client,
 )
 
